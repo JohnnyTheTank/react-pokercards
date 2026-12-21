@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Live Playground
+    url: https://johnnythetank.github.io/react-pokercards/
+    about: Preview all 54 cards, classic & modern styles, 4-color deck, and 3D flip animations
