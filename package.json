@@ -1,6 +1,6 @@
 {
   "name": "react-pokercards",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "React component to render crisp SVG poker cards with zero runtime dependencies",
   "type": "module",
   "sideEffects": false,
