@@ -100,24 +100,24 @@ function InteractiveCard() {
 
 ## Props
 
-| Prop | Type | Default | Description |
-| --- | --- | --- | --- |
-| `short` | `string` | `undefined` | Shorthand notation (`'As'`, `'Td'`, `'10h'`, `'2c'`, `'Oh'`, case-insensitive). Evaluated when `suit` and `point` are unset. |
-| `suit` | `'h' \| 'hearts' \| 'd' \| 'diamonds' \| 's' \| 'spades' \| 'c' \| 'clubs'` | `undefined` | Card suit (case-insensitive). |
-| `point` | `'A' \| 2–10 \| '2'–'10' \| 'T' \| 'J' \| 'Q' \| 'K' \| 'O' \| 'JOKER'` | `undefined` | Card rank/point (`'O'` / `'JOKER'` for Jokers, `'T'` for 10). |
-| `size` | `number` | `120` | Card height in pixels. Width is automatically `size * 3 / 4`. |
-| `isBackwards` | `boolean` | `false` | Renders the card back instead of the face. |
-| `foregroundColor` | `string` | `'#BB5555'` | Card back foreground color. |
-| `backgroundColor` | `string` | `'#AA2222'` | Card back background color. |
-| `variant` | `'classic' \| 'modern'` | `'classic'` | Visual card style (`'classic'` preserves the classic Poker.JS look). |
-| `fourColor` | `boolean` | `false` | Enables 4-color deck (red hearts, blue diamonds, black spades, green clubs). |
-| `suitColors` | `Partial<Record<'h' \| 'd' \| 's' \| 'c', string>>` | `undefined` | Custom color override per suit (takes precedence over `fourColor`). |
-| `flipAnimation` | `boolean` | `false` | Enables CSS 3D flip animation when `isBackwards` toggles. |
-| `flipDuration` | `number` | `400` | Flip transition duration in milliseconds. |
-| `alt` | `string` | auto-generated | Accessible label (`alt=""` marks decorative; omitted generates e.g. `"Ace of Spades"`). |
-| `className` | `string` | `undefined` | CSS class name applied to the root element. |
-| `style` | `React.CSSProperties` | `undefined` | Inline styles applied to the root element. |
-| `...rest` | `SVGProps<SVGSVGElement>` | — | Forwarded to the root element (`onClick`, `data-*`, `aria-*`, etc.), plus `ref`. |
+| Prop              | Type                                                                        | Default        | Description                                                                                                                  |
+| ----------------- | --------------------------------------------------------------------------- | -------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| `short`           | `string`                                                                    | `undefined`    | Shorthand notation (`'As'`, `'Td'`, `'10h'`, `'2c'`, `'Oh'`, case-insensitive). Evaluated when `suit` and `point` are unset. |
+| `suit`            | `'h' \| 'hearts' \| 'd' \| 'diamonds' \| 's' \| 'spades' \| 'c' \| 'clubs'` | `undefined`    | Card suit (case-insensitive).                                                                                                |
+| `point`           | `'A' \| 2–10 \| '2'–'10' \| 'T' \| 'J' \| 'Q' \| 'K' \| 'O' \| 'JOKER'`     | `undefined`    | Card rank/point (`'O'` / `'JOKER'` for Jokers, `'T'` for 10).                                                                |
+| `size`            | `number`                                                                    | `120`          | Card height in pixels. Width is automatically `size * 3 / 4`.                                                                |
+| `isBackwards`     | `boolean`                                                                   | `false`        | Renders the card back instead of the face.                                                                                   |
+| `foregroundColor` | `string`                                                                    | `'#BB5555'`    | Card back foreground color.                                                                                                  |
+| `backgroundColor` | `string`                                                                    | `'#AA2222'`    | Card back background color.                                                                                                  |
+| `variant`         | `'classic' \| 'modern'`                                                     | `'classic'`    | Visual card style (`'classic'` preserves the classic Poker.JS look).                                                         |
+| `fourColor`       | `boolean`                                                                   | `false`        | Enables 4-color deck (red hearts, blue diamonds, black spades, green clubs).                                                 |
+| `suitColors`      | `Partial<Record<'h' \| 'd' \| 's' \| 'c', string>>`                         | `undefined`    | Custom color override per suit (takes precedence over `fourColor`).                                                          |
+| `flipAnimation`   | `boolean`                                                                   | `false`        | Enables CSS 3D flip animation when `isBackwards` toggles.                                                                    |
+| `flipDuration`    | `number`                                                                    | `400`          | Flip transition duration in milliseconds.                                                                                    |
+| `alt`             | `string`                                                                    | auto-generated | Accessible label (`alt=""` marks decorative; omitted generates e.g. `"Ace of Spades"`).                                      |
+| `className`       | `string`                                                                    | `undefined`    | CSS class name applied to the root element.                                                                                  |
+| `style`           | `React.CSSProperties`                                                       | `undefined`    | Inline styles applied to the root element.                                                                                   |
+| `...rest`         | `SVGProps<SVGSVGElement>`                                                   | —              | Forwarded to the root element (`onClick`, `data-*`, `aria-*`, etc.), plus `ref`.                                             |
 
 ## Named Helper Exports
 

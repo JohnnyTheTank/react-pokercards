@@ -1,4 +1,4 @@
-import { type HTMLAttributes, forwardRef } from 'react';
+import { forwardRef, type HTMLAttributes } from 'react';
 import { ClassicBack } from './classic/ClassicBack';
 import { ClassicFace } from './classic/ClassicFace';
 import {
