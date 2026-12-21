@@ -5,9 +5,17 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Changed
+
+- Development tooling updated to Vite 8, Vitest 5, tsup 9, Biome 2, TypeScript 6 and jsdom 31; CI now runs on Node.js 22 and 24.
+- `useUniqueId` picks its implementation once at module load, so every render calls the same hooks.
+
 ## [1.2.0] - 2026-12-21
 
 ### Added
+
 - **Pure Inline SVG Rendering**: Replaced HTML5 `<canvas>` / `toDataURL()` rendering with crisp, resolution-independent inline `<svg>` elements.
 - **Full SSR & React Server Components Support**: Zero browser DOM globals required during render; works out of the box in Next.js, Remix, Astro, and React 16.8–19.
 - **Modern Card Design (`variant="modern"`)**: Opt-in clean playing card style with authentic 2–10 pip layouts, minimalist court emblems (`J`, `Q`, `K`), stylized Jokers, and a geometric lattice card back. (`variant="classic"` remains the default.)
@@ -21,6 +29,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Interactive Playground & Test Suite**: Added Vite playground (`npm run playground`), Vitest + Testing Library test suite (including `v1.1.0` backwards-compatibility and SSR tests), Biome linting/formatting, and GitHub Actions CI/Pages/Release workflows.
 
 ### Fixed
+
 - Eliminated `CanvasRenderingContext2D.prototype` mutation (including overwriting the native `roundRect()` browser API).
 - Fixed invalid SVG path typo (`MM11,161`) on the classic `9` rank symbol.
 - Eliminated initial `null` render flash caused by `useState` + `useEffect` derived state.
@@ -31,5 +40,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [1.1.0] - 2023-03-15
 
 ### Added
+
 - TypeScript support and transpiled `dist/` output.
 - Initial `PokerCard` React component based on `Poker.JS`.

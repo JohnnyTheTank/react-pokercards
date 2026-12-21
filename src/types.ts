@@ -11,20 +11,7 @@ export type Suit = SuitCode | SuitName;
 
 /** Canonical normalized card rank/point code (`'O'` represents Joker). */
 export type PointCode =
-  | 'A'
-  | '2'
-  | '3'
-  | '4'
-  | '5'
-  | '6'
-  | '7'
-  | '8'
-  | '9'
-  | '10'
-  | 'J'
-  | 'Q'
-  | 'K'
-  | 'O';
+  'A' | '2' | '3' | '4' | '5' | '6' | '7' | '8' | '9' | '10' | 'J' | 'Q' | 'K' | 'O';
 
 /** Accepted canonical rank/point values (including numeric 2–10 and `'T'` / `'JOKER'` aliases). */
 export type Point = PointCode | 'T' | 'JOKER' | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10;
