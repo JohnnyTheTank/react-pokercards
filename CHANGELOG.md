@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- README rewritten: preview image, quick start, card notation, SSR and accessibility examples, full API and helper reference, upgrade notes.
 - Development tooling updated to Vite 8, Vitest 5, tsup 9, Biome 2, TypeScript 6 and jsdom 31; CI now runs on Node.js 22 and 24.
 - `useUniqueId` picks its implementation once at module load, so every render calls the same hooks.
 
