@@ -33,7 +33,8 @@
     "check": "npm run lint && npm run typecheck && npm test && npm run build",
     "playground": "vite --config playground/vite.config.ts",
     "playground:build": "vite build --config playground/vite.config.ts",
-    "prepublishOnly": "npm run check"
+    "prepublishOnly": "npm run check",
+    "docs:hero": "npm run build && node scripts/render-hero.mjs"
   },
   "repository": {
     "type": "git",
