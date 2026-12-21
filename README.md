@@ -3,7 +3,7 @@
 # react-pokercards
 
 **Crisp, zero-dependency SVG playing cards for React.**
-Server-rendered, accessible, typed, and a drop-in upgrade from `v1.1`.
+Server-rendered, accessible and fully typed.
 
 [![npm version](https://img.shields.io/npm/v/react-pokercards?color=cb3837&logo=npm)](https://www.npmjs.com/package/react-pokercards)
 [![npm downloads](https://img.shields.io/npm/dm/react-pokercards?color=cb3837)](https://www.npmjs.com/package/react-pokercards)
@@ -31,7 +31,7 @@ Server-rendered, accessible, typed, and a drop-in upgrade from `v1.1`.
 - [Examples](#examples)
 - [API](#api)
 - [Compatibility](#compatibility)
-- [Upgrading from v1.1](#upgrading-from-v11)
+- [Upgrading from 1.1](#upgrading-from-11)
 - [Contributing](#contributing)
 - [Credits & license](#credits--license)
 
@@ -77,7 +77,7 @@ The default export works too: `import PokerCard from 'react-pokercards'`.
 ## Card notation
 
 A card is described either by `short` or by `point` plus `suit`. All inputs are case-insensitive.
-`short` is only read when neither `point` nor `suit` is set (the same precedence as in v1.1).
+`short` is only read when neither `point` nor `suit` is set.
 
 | Rank  | `point`                | `short` example | Suit     | `suit`              |
 | ----- | ---------------------- | --------------- | -------- | ------------------- |
@@ -236,9 +236,9 @@ import type { ParsedCard, PokerCardProps } from 'react-pokercards';
 | Module formats | ESM and CommonJS, with type definitions for both                   |
 | Browsers       | All browsers with inline SVG support (every current browser)       |
 
-## Upgrading from v1.1
+## Upgrading from 1.1
 
-`v1.2` keeps the full `v1.1` API, so existing `<PokerCard />` usage keeps working unchanged. The differences you may notice:
+Version 1.2 keeps the full 1.1 API, so existing `<PokerCard />` usage keeps working unchanged. The differences you may notice:
 
 - Cards render as an inline `<svg>` instead of an `<img>` drawn on a `<canvas>`. Styling that targets `img` should target `svg` instead.
 - Cards render on the first pass, also on the server, without a brief empty frame.
