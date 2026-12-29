@@ -5,12 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [1.2.2] - 2026-12-29
 
 ### Changed
 
 - Playground site redesigned: interactive hand on a felt table, prop configurator with live code, the full deck with copy-on-click, and live demos for sizing, accessibility and server rendering.
 - README mentions the previous major API only where upgrading requires it.
+- Development tooling updated to Biome 2.6.12, Vite 8.4.6 and `@vitejs/plugin-react` 6.4.0, playground fonts to Fontsource 6. The library code is unchanged from 1.2.1.
 
 ## [1.2.1] - 2026-12-21
 
