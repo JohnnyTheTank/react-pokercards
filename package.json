@@ -62,7 +62,7 @@
   "devDependencies": {
     "@biomejs/biome": "^2.6.11",
     "@fontsource-variable/atkinson-hyperlegible-next": "^6.0.0",
-    "@fontsource-variable/big-shoulders-display": "^5.3.1",
+    "@fontsource-variable/big-shoulders-display": "^6.0.0",
     "@fontsource-variable/jetbrains-mono": "^6.0.0",
     "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.3.3",
